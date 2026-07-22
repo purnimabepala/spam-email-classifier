@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spam Email & SMS Classifier Using Machine Learning
 
 This is an automated text classification application built using **Natural Language Processing (NLP)** and **Machine Learning** in Python. The platform features an interactive and premium dashboard interface built in **Streamlit** to classify emails/SMS messages as **Spam** or **Ham (Not Spam)**, analyze training data statistics, inspect keyword clouds, and compare different classification models.
@@ -86,3 +87,6 @@ Each text message undergoes the following preprocessing steps (in `preprocess.py
     *   **Random Forest:** Accuracy: ~97.58% | Precision: ~97.94%
 
 *Why Naive Bayes is chosen:* High **Precision** is crucial for spam classifiers because it minimizes **False Positives** (i.e. blocking regular legitimate emails).
+=======
+# spam-email-classifier
+>>>>>>> 72fcba2ba83d5bde3c87832ee0554cf26cc1edf8
