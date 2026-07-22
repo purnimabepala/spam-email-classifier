@@ -1,0 +1,66 @@
+{
+    "Multinomial Naive Bayes": {
+        "accuracy": 0.9768,
+        "precision": 0.9904,
+        "recall": 0.8175,
+        "f1_score": 0.8957,
+        "confusion_matrix": [
+            [
+                906,
+                1
+            ],
+            [
+                23,
+                103
+            ]
+        ]
+    },
+    "Logistic Regression": {
+        "accuracy": 0.9593,
+        "precision": 0.9667,
+        "recall": 0.6905,
+        "f1_score": 0.8056,
+        "confusion_matrix": [
+            [
+                904,
+                3
+            ],
+            [
+                39,
+                87
+            ]
+        ]
+    },
+    "Support Vector Machine": {
+        "accuracy": 0.9777,
+        "precision": 0.9478,
+        "recall": 0.8651,
+        "f1_score": 0.9046,
+        "confusion_matrix": [
+            [
+                901,
+                6
+            ],
+            [
+                17,
+                109
+            ]
+        ]
+    },
+    "Random Forest": {
+        "accuracy": 0.9768,
+        "precision": 0.9811,
+        "recall": 0.8254,
+        "f1_score": 0.8966,
+        "confusion_matrix": [
+            [
+                905,
+                2
+            ],
+            [
+                22,
+                104
+            ]
+        ]
+    }
+}
